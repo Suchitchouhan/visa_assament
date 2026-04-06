@@ -234,22 +234,6 @@ Response (201 Created):
 - For operation types 1, 2, 3 (purchases/withdrawals): amounts are converted to negative
 - For operation type 4 (credit voucher): amounts are converted to positive
 
-#### Get Transaction
-
-```http
-GET /transactions/:transactionId
-```
-
-Response (200 OK):
-```json
-{
-  "transaction_id": 1,
-  "account_id": 1,
-  "operation_type_id": 4,
-  "amount": 123.45,
-  "event_date": "2026-04-06T10:32:07.7199222Z"
-}
-```
 
 
 ### Error Responses
